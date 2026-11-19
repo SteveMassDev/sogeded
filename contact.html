@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#007fa8">
+  <meta name="description" content="Contactez SOGEDED pour votre besoin de dégraissage et de décontamination industrielle. Préparez votre demande de devis et échangez avec nous sur WhatsApp.">
+  <title>Contact & demande de devis — SOGEDED</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="contact.css">
+  <script src="contact.js" defer></script>
+</head>
+<body class="contact-page">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="SOGEDED, retour à l’accueil"><img class="brand-logo" src="assets/logo-sogeded-hd.png" width="2172" height="724" alt="SOGEDED — Société de gestion des déchets dangereux"></a>
+    <nav class="nav" aria-label="Navigation principale"><a href="index.html#traitements">Ce que nous traitons</a><a href="index.html#methode">Notre méthode</a><a href="index.html#secteurs">Secteurs</a><a href="contact.html" aria-current="page">Contact</a></nav>
+    <a class="button button--ghost contact-home" href="index.html">Accueil</a>
+  </div></header>
+
+  <main id="contenu">
+    <section class="contact-intro">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Fil d’Ariane"><a href="index.html">Accueil</a><span aria-hidden="true">/</span><span aria-current="page">Contact</span></nav>
+        <span class="eyebrow">Parlons de votre matériel</span>
+        <h1>Votre besoin.<br><span class="accent">Notre point de départ.</span></h1>
+        <p>Une pièce, une machine ou une cuve à traiter ? Décrivez votre besoin pour préparer ensemble la suite de vos opérations.</p>
+      </div>
+    </section>
+
+    <div class="wrap contact-grid">
+      <section class="request-card" aria-labelledby="form-title">
+        <div class="form-heading"><span class="form-kicker">Demande de devis</span><h2 id="form-title">Dites-nous l’essentiel.</h2><p>Les champs marqués d’un astérisque (*) sont obligatoires.</p></div>
+        <form id="quote-form">
+          <fieldset>
+            <legend>Vos coordonnées</legend>
+            <div class="form-grid">
+              <div class="field"><label for="name">Votre nom *</label><input id="name" name="name" autocomplete="name" placeholder="Prénom et nom" required maxlength="100"></div>
+              <div class="field"><label for="company">Entreprise <span>(facultatif)</span></label><input id="company" name="company" autocomplete="organization" placeholder="Nom de votre entreprise" maxlength="150"></div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Votre besoin</legend>
+            <div class="form-grid">
+              <div class="field"><label for="equipment">Matériel à traiter *</label><select id="equipment" name="equipment" required><option value="">Sélectionnez le matériel</option><option>Pièces & outillage</option><option>Machines & équipements</option><option>Cuves & réservoirs</option><option>Bacs de rétention</option><option>Filtres</option><option>Résidus huileux</option><option>Autre besoin</option></select></div>
+              <div class="field"><label for="location">Lieu d’intervention *</label><input id="location" name="location" autocomplete="address-level2" placeholder="Ville et site concerné" required maxlength="180"></div>
+              <div class="field field-wide"><label for="description">Décrivez votre besoin *</label><textarea id="description" name="description" rows="5" placeholder="Type de dépôts, quantité de matériel, dimensions, contraintes ou date souhaitée…" required maxlength="2000" aria-describedby="description-help"></textarea><p class="field-help" id="description-help">Ces précisions nous aideront à comprendre votre situation.</p></div>
+            </div>
+          </fieldset>
+          <div class="form-actions"><button class="button" id="prepare" type="submit" disabled>Préparer ma demande</button><p>Vous pourrez relire votre message avant de l’envoyer sur WhatsApp. Vous pourrez aussi y joindre des photos.</p></div>
+          <noscript><p>Activez JavaScript pour préparer votre demande, ou <a href="https://wa.me/237657946040">contactez-nous directement sur WhatsApp</a>.</p></noscript>
+        </form>
+        <section class="message-preview" id="message-preview" aria-labelledby="preview-title" hidden>
+          <h3 id="preview-title" tabindex="-1">Votre demande est prête.</h3>
+          <p>Vérifiez le récapitulatif ci-dessous. L’envoi se fait ensuite dans WhatsApp.</p>
+          <pre id="message-text"></pre>
+          <div class="preview-actions"><a class="button" id="whatsapp-send" target="_blank" rel="noopener noreferrer">Continuer sur WhatsApp <span class="sr-only">(nouvel onglet)</span></a><button class="button button--ghost" id="copy-message" type="button">Copier le message</button></div>
+          <p class="copy-status" id="copy-status" role="status"></p>
+        </section>
+      </section>
+
+      <aside class="contact-aside" aria-label="Informations de contact">
+        <section class="direct-card">
+          <div class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l-3 2 2-6a8.5 8.5 0 1 1 18-4.5Z"/><path d="M7 10h10M7 14h6"/></svg></div>
+          <h2>Échangeons directement.</h2><p>Vous préférez nous expliquer votre besoin de vive voix ou par message ?</p>
+          <a class="contact-phone" href="tel:+237657946040">+237 657 946 040</a>
+          <a class="button" href="https://wa.me/237657946040" target="_blank" rel="noopener noreferrer">Nous écrire sur WhatsApp <span class="sr-only">(nouvel onglet)</span></a>
+        </section>
+        <section class="next-card"><h2>Et ensuite ?</h2><ul class="contact-steps"><li><strong>Nous échangeons sur votre besoin</strong><p>Le matériel, son état et les dépôts à traiter.</p></li><li><strong>Nous précisons les conditions</strong><p>Le lieu, les contraintes et les modalités de prise en charge.</p></li><li><strong>Nous définissons la suite</strong><p>Une proposition adaptée aux informations recueillies.</p></li></ul></section>
+        <div class="advice-card"><strong>Un détail qui aide</strong><p>Préparez quelques photos du matériel et des zones encrassées pour votre échange sur WhatsApp.</p></div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="wrap contact-footer">
+    <div><a class="brand" href="index.html"><img class="brand-logo" src="assets/logo-sogeded-hd.png" width="2172" height="724" alt="SOGEDED" loading="lazy"></a><p>Assainissement & dégraissage industriel</p></div>
+    <nav aria-label="Navigation de pied de page"><a href="index.html">Accueil</a><a href="index.html#traitements">Nos prestations</a><a href="contact.html" aria-current="page">Contact</a></nav>
+    <p>© <span id="year">2026</span> SOGEDED</p>
+  </div></footer>
+</body>
+</html>
