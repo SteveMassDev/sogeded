@@ -1,0 +1,15 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "AGENTS.md",
+      "index.old.html",
+      "assets/index.html",
+      "assets/404.html",
+      "firebase-debug*.log"
+    ]
+  }
+}
